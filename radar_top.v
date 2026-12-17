@@ -1,7 +1,4 @@
 
- 
-module logic_spec_tb;
-
     logic reset;
     logic enable;
     logic input_a;
@@ -62,4 +59,6 @@ module logic_spec_tb;
     end
 
 endmodule
+
+
 

@@ -1,20 +1,54 @@
-🚀 FPGA-Based Radar Visualization Prototype
+🚀 SWYNEX VLSI Internship – Task 01
 
-We are excited to share our team project, FPGA-Based Radar Visualization Prototype, implemented using FPGA and VGA display technology.
+Project Title
 
-🎯 Project Highlights:
-🔹 Generates a rotating radar scanning line.
-🔹 Displays multiple simulated targets at different locations.
-🔹 Uses FPGA hardware logic for real-time visual scan generation.
-🔹 Demonstrates radar visualization through a VGA monitor.
+Design and Verification of Reset and Enable Controlled AND Logic Circuit Using SystemVerilog.
 
-💡 This project helped us gain practical knowledge of FPGA design, digital logic implementation, Verilog HDL, and VGA graphics generation.
+Objective
 
-👩‍💻 Team Members:
-🔹 Sneka V
-🔹 Pavithra G
-🔹 Mohan S
+To design a combinational logic circuit using SystemVerilog and verify its functionality through a testbench.
 
-Grateful for this hands-on learning experience and excited to explore more innovative hardware projects! 💚
+Project Description
 
-#FPGA #VerilogHDL #VGA #RadarVisualization #DigitalDesign #HardwareDesign #ECE #MiniProject #Teamwork #EngineeringStudents
+This project implements a combinational logic circuit with four inputs: Reset, Enable, Input A, and Input B, and one output Y.
+
+The output becomes HIGH only when Reset is LOW and Enable, Input A, and Input B are HIGH. Otherwise, the output remains LOW.
+
+Boolean Expression
+
+"Y = (~Reset) & Enable & A & B"
+
+Tools Used
+
+- SystemVerilog
+- ModelSim
+- RTL Design
+- Functional Verification
+
+Project Files
+
+- "logic_spec.sv" – RTL design code.
+- "logic_spec_tb.sv" – Testbench code.
+- "truth_table.csv" – Truth table.
+- "validation_results.csv" – Validation results.
+- "Task01_Report.pdf" – Project report.
+
+Verification
+
+The testbench checks all 16 possible binary input combinations and compares actual outputs with expected outputs.
+
+Learning Outcomes
+
+- Combinational logic design.
+- SystemVerilog RTL coding.
+- Testbench development.
+- Boolean expressions and truth tables.
+- Functional verification.
+
+Conclusion
+
+This task provided practical experience in digital logic design, SystemVerilog programming, and functional verification.
+
+Internship: SWYNEX VLSI Design Internship
+Task: 01 – Specify Logic
+Domain: VLSI Design
